@@ -1,180 +1,176 @@
-# league 17676 Julid NBA League, 12 teams, scraped 2026-11-16T23:02:40.502Z. tid|team|yahoo_pid|name|slot|nba_team-positions|status
+# league 17676 Julid NBA League, 12 teams, scraped 2026-11-30T11:02:05.155Z. tid|team|yahoo_pid|name|slot|nba_team-positions|status
 1|The Black Order|6016|Trae Young|PG|WAS-PG|
-1|The Black Order|10590|Darryn Peterson|SG|UTA-PG,SG|
-1|The Black Order|6205|N. Alexander-Walker|G|ATL-PG,SG|
-1|The Black Order|6420|Jaden McDaniels|SF|MIN-SF|
-1|The Black Order|3704|LeBron James|PF|PHI-SF,PF|O
-1|The Black Order|10265|Matas Buzelis|F|CHI-SF,PF|
-1|The Black Order|10447|Khaman Maluach|C|PHX-C|
-1|The Black Order|10456|Danny Wolf|C|BKN-PF,C|
-1|The Black Order|6711|Christian Braun|Util|DEN-SG,SF,PF|
-1|The Black Order|6219|Nic Claxton|Util|CHI-C|
-1|The Black Order|5832|John Collins|BN|DET-PF,C|
-1|The Black Order|6562|Jalen Johnson|BN|ATL-SF,PF|
-1|The Black Order|10274|Kel'el Ware|BN|MIL-C|
-1|The Black Order|6691|Paolo Banchero|IL|ORL-PF|O
+1|The Black Order|6711|Christian Braun|SG|EN-SG,SF,PF|D
+1|The Black Order|5754|Alex Caruso|G|KC-SG,SF|O
+1|The Black Order|6562|Jalen Johnson|SF|ATL-SF,PF|
+1|The Black Order|3704|LeBron James|PF|PHI-SF,PF|Q
+1|The Black Order|6420|Jaden McDaniels|F|MIN-SF|
+1|The Black Order|10274|Kel'el Ware|C|MIL-C|
+1|The Black Order|6219|Nic Claxton|C|CHI-C|
+1|The Black Order|5832|John Collins|Util|ET-PF,C|D
+1|The Black Order|6073|Duncan Robinson|Util|DET-SG,SF|O
+1|The Black Order|6205|N. Alexander-Walker|BN|ATL-PG,SG|
+1|The Black Order|10590|Darryn Peterson|BN|UTA-PG,SG|
+1|The Black Order|10265|Matas Buzelis|BN|CHI-SF,PF|
 1|The Black Order|6404|Tyrese Haliburton|IL|IND-PG,SG|O
-2|Mamba|10115|Brandin Podziemski|PG|GSW-PG,SG|
-2|Mamba|6057|De'Anthony Melton|SG|GSW-PG,SG|
-2|Mamba|5602|Jaylen Brown|G|PHI-SG,SF,PF|
-2|Mamba|10465|Cedric Coward|SF|MEM-SG,SF|
-2|Mamba|6596|Sandro Mamukelashvili|PF|LAL-PF,C|
-2|Mamba|10312|Pelle Larsson|F|MIA-SG,SF|O
+1|The Black Order|6691|Paolo Banchero|IL|ORL-PF|O
+2|Mamba|6512|Cade Cunningham|PG|DET-PG,SG|O
+2|Mamba|10290|Stephon Castle|SG|SAS-PG,SG|
+2|Mamba|10276|Jared McCain|G|KC-PG,SG|O
+2|Mamba|6515|Scottie Barnes|SF|TOR-SF,PF,C|
+2|Mamba|10065|Toumani Camara|PF|OR-SF,PF|P
+2|Mamba|10465|Cedric Coward|F|MEM-SG,SF|
+2|Mamba|6596|Sandro Mamukelashvili|C|LAL-PF,C|
 2|Mamba|6712|Walker Kessler|C|LAL-C|
-2|Mamba|5663|Ivica Zubac|C|IND-C|
-2|Mamba|10065|Toumani Camara|Util|POR-SF,PF|
-2|Mamba|6038|Robert Williams III|Util|POR-C|
-2|Mamba|6512|Cade Cunningham|BN|DET-PG,SG|
-2|Mamba|10290|Stephon Castle|BN|SAS-PG,SG|
-2|Mamba|6165|RJ Barrett|BN|TOR-SG,SF,PF|
+2|Mamba|10312|Pelle Larsson|Util|MIA-SG,SF|
+2|Mamba|10115|Brandin Podziemski|Util|GSW-PG,SG|
+2|Mamba|10340|Jaylen Wells|BN|MEM-SG,SF|
+2|Mamba|5602|Jaylen Brown|BN|PHI-SG,SF,PF|Q
+2|Mamba|5663|Ivica Zubac|BN|IND-C|
+2|Mamba|6165|RJ Barrett|IL|TOR-SG,SF,PF|O
 2|Mamba|6015|Jaren Jackson Jr.|IL|UTA-PF,C|O
-2|Mamba|6515|Scottie Barnes|IL|TOR-SF,PF,C|
 3|J.R|10582|Darius Acuff Jr.|PG|SAC-PG|
-3|J.R|6175|Tyler Herro|SG|MIL-PG,SG|
-3|J.R|6417|Immanuel Quickley|G|TOR-PG,SG|
-3|J.R|6549|Jonathan Kuminga|SF|MIN-SF,PF|
-3|J.R|6411|Saddiq Bey|PF|NOP-SF,PF|
-3|J.R|6173|Cameron Johnson|F|DEN-SF,PF|
+3|J.R|10576|Brayden Burries|SG|MIL-SG|
+3|J.R|6167|Darius Garland|G|LAC-PG|
+3|J.R|10599|AJ Dybantsa|SF|WAS-SF|
+3|J.R|6550|Franz Wagner|PF|RL-SF,PF|O
+3|J.R|5318|Julius Randle|F|BKN-PF|
 3|J.R|6733|Moussa Diabaté|C|CHA-C|
-3|J.R|5827|Bam Adebayo|C|MIA-PF,C|
-3|J.R|5318|Julius Randle|Util|BKN-PF|
-3|J.R|6550|Franz Wagner|Util|ORL-SF,PF|
-3|J.R|10599|AJ Dybantsa|BN|WAS-SF|
-3|J.R|5471|Myles Turner|BN|MIL-C|
-3|J.R|6014|Luka Dončić|BN|LAL-PG,SG|
-3|J.R|6703|Jalen Duren|IL|DET-C|O
-4|Frontal II|5727|Fred VanVleet|PG|HOU-PG|
-4|Frontal II|4563|James Harden|SG|CLE-PG,SG|
-4|Frontal II|10472|Tyrese Proctor|G|CLE-PG,SG|
-4|Frontal II|5506|Norman Powell|SF|CHI-SG,SF|
-4|Frontal II|6558|Alperen Şengün|PF|HOU-PF,C|
-4|Frontal II|6401|Deni Avdija|F|POR-SG,SF,PF|
+3|J.R|6703|Jalen Duren|C|DET-C|O
+3|J.R|6014|Luka Dončić|Util|LAL-PG,SG|
+3|J.R|6173|Cameron Johnson|Util|EN-SF,PF|D
+3|J.R|6549|Jonathan Kuminga|BN|MIN-SF,PF|
+3|J.R|5827|Bam Adebayo|BN|MIA-PF,C|
+3|J.R|5327|Jusuf Nurkić|BN|UTA-C|
+3|J.R|5471|Myles Turner|IL|MIL-C|O
+4|Frontal II|4563|James Harden|PG|CLE-PG,SG|
+4|Frontal II|5324|Zach LaVine|SG|SAC-PG,SG,SF|O
+4|Frontal II|5727|Fred VanVleet|G|HOU-PG|
+4|Frontal II|10275|Tristan da Silva|SF|RL-SF,PF|O
+4|Frontal II|6754|Julian Champagnie|PF|SAS-SF,PF|
+4|Frontal II|6558|Alperen Şengün|F|HOU-PF,C|
+4|Frontal II|6581|Neemias Queta|C|BOS-C|
 4|Frontal II|10294|Alex Sarr|C|WAS-C|
-4|Frontal II|6018|Wendell Carter Jr.|C|ORL-C|
-4|Frontal II|6581|Neemias Queta|Util|BOS-C|O
 4|Frontal II|5197|Rudy Gobert|Util|MIN-C|
-4|Frontal II|5324|Zach LaVine|BN|SAC-PG,SG,SF|Q
-4|Frontal II|6017|Mo Bamba|BN|UTA-C|
-4|Frontal II|6019|Collin Sexton|BN|LAL-PG,SG|
+4|Frontal II|6411|Saddiq Bey|Util|NOP-SF,PF|
+4|Frontal II|6401|Deni Avdija|BN|POR-SG,SF,PF|Q
+4|Frontal II|5506|Norman Powell|BN|CHI-SG,SF|O
+4|Frontal II|6018|Wendell Carter Jr.|BN|RL-C|O
 4|Frontal II|6355|Anthony Edwards|IL|MIN-PG,SG|O
 4|Frontal II|5769|Lauri Markkanen|IL|UTA-SF,PF|O
-5|AK47 Shoot|10440|Jeremiah Fears|PG|NOP-PG,SG|
-5|AK47 Shoot|10108|Amen Thompson|SG|HOU-PG,SG|Q
-5|AK47 Shoot|5842|Derrick White|G|BOS-PG,SG|
-5|AK47 Shoot|10096|Ausar Thompson|SF|DET-SG,SF,PF|
-5|AK47 Shoot|10275|Tristan da Silva|PF|ORL-SF,PF|
+5|AK47 Shoot|5842|Derrick White|PG|BOS-PG,SG|
+5|AK47 Shoot|6208|Matisse Thybulle|SG|LAL-SG,SF|
+5|AK47 Shoot|10440|Jeremiah Fears|G|NOP-PG,SG|
+5|AK47 Shoot|10092|Jaime Jaquez Jr.|SF|MIL-SG,SF,PF|
+5|AK47 Shoot|10096|Ausar Thompson|PF|ET-SG,SF,PF|D
 5|AK47 Shoot|5475|Kelly Oubre Jr.|F|IND-SF,PF|
-5|AK47 Shoot|5007|Anthony Davis|C|WAS-PF,C|
 5|AK47 Shoot|6253|Naz Reid|C|CHA-PF,C|
-5|AK47 Shoot|10585|Keaton Wagler|Util|LAC-SG|
-5|AK47 Shoot|10288|Reed Sheppard|Util|HOU-PG,SG|
+5|AK47 Shoot|5007|Anthony Davis|C|WAS-PF,C|
+5|AK47 Shoot|6022|Shai Gilgeous-Alexander|Util|KC-PG|O
+5|AK47 Shoot|10108|Amen Thompson|Util|HOU-PG,SG,SF|
 5|AK47 Shoot|10462|Ace Bailey|BN|UTA-SF,PF|
-5|AK47 Shoot|6022|Shai Gilgeous-Alexander|BN|OKC-PG|
-5|AK47 Shoot|6208|Matisse Thybulle|BN|LAL-SG,SF|
-5|AK47 Shoot|5601|Brandon Ingram|IL|LAC-SG,SF,PF|O
+5|AK47 Shoot|5601|Brandon Ingram|BN|LAC-SG,SF,PF|
+5|AK47 Shoot|10333|Jamal Shead|BN|TOR-PG|
 5|AK47 Shoot|6514|Evan Mobley|IL|CLE-PF,C|O
-6|13 Mc donald|6418|Payton Pritchard|PG|BOS-PG|
-6|13 Mc donald|6516|Jalen Suggs|SG|ORL-PG,SG|
-6|13 Mc donald|6513|Jalen Green|G|PHX-SG,SF|
-6|13 Mc donald|6422|Desmond Bane|SF|ORL-SG,SF|
-6|13 Mc donald|6402|Jalen Smith|PF|CHI-PF,C|
-6|13 Mc donald|5843|Josh Hart|F|NYK-SG,SF|
-6|13 Mc donald|5640|Jakob Poeltl|C|TOR-C|
-6|13 Mc donald|5352|Nikola Jokić|C|DEN-C|
-6|13 Mc donald|5638|Jamal Murray|Util|DEN-PG|
+6|13 Mc donald|6516|Jalen Suggs|PG|RL-PG,SG|O
+6|13 Mc donald|6721|Andrew Nembhard|SG|IND-PG,SG|
+6|13 Mc donald|5638|Jamal Murray|G|EN-PG|D
+6|13 Mc donald|6422|Desmond Bane|SF|RL-SG,SF|O
+6|13 Mc donald|6720|Peyton Watson|PF|CLE-SF,PF|
+6|13 Mc donald|6513|Jalen Green|F|HX-SG,SF|P
+6|13 Mc donald|5352|Nikola Jokić|C|EN-C|D
+6|13 Mc donald|6226|Daniel Gafford|C|DAL-C|Q
 6|13 Mc donald|10327|Cam Spencer|Util|MEM-PG,SG|
-6|13 Mc donald|6694|Keegan Murray|BN|SAC-SF,PF|
+6|13 Mc donald|6418|Payton Pritchard|Util|BOS-PG|
+6|13 Mc donald|5640|Jakob Poeltl|BN|TOR-C|
+6|13 Mc donald|6402|Jalen Smith|BN|CHI-PF,C|
 6|13 Mc donald|5836|OG Anunoby|BN|NYK-SF,PF|
-6|13 Mc donald|6226|Daniel Gafford|BN|DAL-C|
-6|13 Mc donald|6721|Andrew Nembhard|IL|IND-PG,SG|Q
 6|13 Mc donald|6692|Chet Holmgren|IL|OKC-PF,C|O
+6|13 Mc donald|5843|Josh Hart|IL|NYK-SG,SF|O
 7|Win-D|6044|Jalen Brunson|PG|NYK-PG|
-7|Win-D|6597|Aaron Wiggins|SG|ATL-SG,SF|
+7|Win-D|5473|Devin Booker|SG|HX-PG,SG|P
 7|Win-D|5767|De'Aaron Fox|G|SAS-PG|
-7|Win-D|10092|Jaime Jaquez Jr.|SF|MIL-SG,SF,PF|
-7|Win-D|6023|Miles Bridges|PF|PHX-PF|
-7|Win-D|6707|Tari Eason|F|HOU-SG,SF,PF|
+7|Win-D|4892|Klay Thompson|SF|MIA-SG,SF|
+7|Win-D|6023|Miles Bridges|PF|HX-PF|P
+7|Win-D|6441|Isaiah Joe|F|ET-SG,SF|D
 7|Win-D|10094|Victor Wembanyama|C|SAS-C|
-7|Win-D|5658|Pascal Siakam|C|IND-PF,C|
-7|Win-D|5473|Devin Booker|Util|PHX-PG,SG|
-7|Win-D|4472|Brook Lopez|Util|LAC-C|
-7|Win-D|4892|Klay Thompson|BN|MIA-SG,SF|
+7|Win-D|4472|Brook Lopez|C|LAC-C|
+7|Win-D|10570|Allen Graves|Util|TOR-PF|
+7|Win-D|6597|Aaron Wiggins|Util|ATL-SG,SF|
+7|Win-D|10095|Anthony Black|BN|RL-PG,SG,SF|O
 7|Win-D|10444|Derik Queen|BN|NOP-PF,C|
-7|Win-D|10095|Anthony Black|BN|ORL-PG,SG,SF|
-7|Win-D|5327|Jusuf Nurkić|IL|UTA-C|O
+7|Win-D|5658|Pascal Siakam|BN|IND-PF,C|
 7|Win-D|6702|Jalen Williams|IL|OKC-SF,PF|O
-8|Bebitoo’s Team|6167|Darius Garland|PG|LAC-PG|
-8|Bebitoo’s Team|6548|Josh Giddey|SG|CHI-PG,SG|
-8|Bebitoo’s Team|4622|Jrue Holiday|G|POR-PG,SG|
-8|Bebitoo’s Team|5765|Jayson Tatum|SF|BOS-SF,PF|
-8|Bebitoo’s Team|10272|Kyshawn George|PF|WAS-SG,SF,PF|
-8|Bebitoo’s Team|6037|Landry Shamet|F|NYK-SG,SF|
+8|Bebitoo’s Team|10316|Daniss Jenkins|PG|ET-PG,SG|D
+8|Bebitoo’s Team|6169|Coby White|SG|CHA-PG,SG|
+8|Bebitoo’s Team|6175|Tyler Herro|G|MIL-PG,SG|
+8|Bebitoo’s Team|5747|Derrick Jones Jr.|SF|LAC-SF,PF|
+8|Bebitoo’s Team|5765|Jayson Tatum|PF|BOS-SF,PF|
+8|Bebitoo’s Team|10272|Kyshawn George|F|WAS-SG,SF,PF|
 8|Bebitoo’s Team|5642|Domantas Sabonis|C|SAC-PF,C|
 8|Bebitoo’s Team|6571|Day'Ron Sharpe|C|BKN-C|
-8|Bebitoo’s Team|10316|Daniss Jenkins|Util|DET-PG,SG|
-8|Bebitoo’s Team|10287|Zach Edey|Util|MEM-C|Q
-8|Bebitoo’s Team|6169|Coby White|BN|CHA-PG,SG|
-8|Bebitoo’s Team|10579|Aday Mara|BN|OKC-C|
-8|Bebitoo’s Team|6578|Miles McBride|BN|NYK-PG,SG|
+8|Bebitoo’s Team|10579|Aday Mara|Util|OKC-C|O
+8|Bebitoo’s Team|4622|Jrue Holiday|Util|OR-PG,SG|P
+8|Bebitoo’s Team|6548|Josh Giddey|BN|CHI-PG,SG|Q
+8|Bebitoo’s Team|6417|Immanuel Quickley|BN|TOR-PG,SG|
+8|Bebitoo’s Team|6171|Rui Hachimura|BN|LAC-SF,PF|
+8|Bebitoo’s Team|10287|Zach Edey|IL|MEM-C|O
 8|Bebitoo’s Team|10450|Kon Knueppel|IL|CHA-SG,SF|O
-8|Bebitoo’s Team|6720|Peyton Watson|IL|CLE-SF,PF|
-9|Sigma Team|6395|LaMelo Ball|PG|MIN-PG|
-9|Sigma Team|10454|VJ Edgecombe|SG|PHI-PG,SG|
-9|Sigma Team|4244|Kevin Durant|G|HOU-SG,SF,PF|
-9|Sigma Team|10340|Jaylen Wells|SF|MEM-SG,SF|
+9|Sigma Team|6395|LaMelo Ball|PG|MIN-PG|O
+9|Sigma Team|10454|VJ Edgecombe|SG|HI-PG,SG|P
+9|Sigma Team|6032|Grayson Allen|G|CHA-SG,SF|
+9|Sigma Team|6166|De'Andre Hunter|SF|SAC-SF,PF|
+9|Sigma Team|10468|Cooper Flagg|PF|AL-SG,SF,PF|D
+9|Sigma Team|10104|Brandon Miller|F|CHA-SF,PF|
+9|Sigma Team|10289|Yves Missi|C|NOP-C|
 9|Sigma Team|5835|Jarrett Allen|C|CLE-C|
-9|Sigma Team|5294|Joel Embiid|C|PHI-C|Q
-9|Sigma Team|5012|Damian Lillard|Util|POR-PG|
-9|Sigma Team|10617|Meleek Thomas|Util|CLE-SG|
-9|Sigma Team|10104|Brandon Miller|BN|CHA-SF,PF|
-9|Sigma Team|5856|Isaiah Hartenstein|BN|OKC-C|
-9|Sigma Team|10468|Cooper Flagg|BN|DAL-SG,SF,PF|
-9|Sigma Team|6166|De'Andre Hunter|BN|SAC-SF,PF|Q
-9|Sigma Team|6032|Grayson Allen|BN|CHA-SG,SF|
-9|Sigma Team|10289|Yves Missi|IL|NOP-C|
+9|Sigma Team|10445|Egor Dëmin|Util|BKN-PG,SG|
+9|Sigma Team|5012|Damian Lillard|BN|POR-PG|O
+9|Sigma Team|4244|Kevin Durant|BN|HOU-SG,SF,PF|
+9|Sigma Team|5294|Joel Embiid|BN|PHI-C|Q
+9|Sigma Team|5856|Isaiah Hartenstein|BN|KC-C|O
 9|Sigma Team|4912|Jimmy Butler III|IL|GSW-SF,PF|O
-10|APEX DOMINION|10100|Keyonte George|PG|UTA-PG,SG|
-10|APEX DOMINION|6499|Naji Marshall|SG|DAL-SG,SF,PF|
-10|APEX DOMINION|6568|Bones Hyland|G|MIN-PG,SG|
-10|APEX DOMINION|10571|Yaxel Lendeborg|SF|GSW-SF,PF|
-10|APEX DOMINION|4725|Paul George|PF|BOS-SF,PF|
-10|APEX DOMINION|5185|Giannis Antetokounmpo|F|MIA-PF,C|
-10|APEX DOMINION|10443|Collin Murray-Boyles|C|TOR-PF,C|
+10|APEX DOMINION|10304|Ajay Mitchell|PG|KC-PG,SG,SF|O
+10|APEX DOMINION|4840|Kyrie Irving|SG|AL-PG,SG|D
+10|APEX DOMINION|6606|Austin Reaves|G|LAL-PG,SG,SF|
+10|APEX DOMINION|6694|Keegan Murray|SF|SAC-SF,PF|
+10|APEX DOMINION|6450|Paul Reed|PF|ET-PF,C|D
+10|APEX DOMINION|4725|Paul George|F|BOS-SF,PF|
+10|APEX DOMINION|5185|Giannis Antetokounmpo|C|MIA-PF,C|
 10|APEX DOMINION|6398|Onyeka Okongwu|C|ATL-C|
-10|APEX DOMINION|10304|Ajay Mitchell|Util|OKC-PG,SG|
-10|APEX DOMINION|6450|Paul Reed|Util|DET-PF,C|
-10|APEX DOMINION|4840|Kyrie Irving|BN|DAL-PG,SG|Q
-10|APEX DOMINION|6734|Ryan Rollins|BN|MIL-PG,SG|Q
-10|APEX DOMINION|6606|Austin Reaves|BN|LAL-PG,SG,SF|Q
-10|APEX DOMINION|6212|Ty Jerome|IL|MEM-PG,SG|O
+10|APEX DOMINION|10100|Keyonte George|Util|UTA-PG,SG|
+10|APEX DOMINION|6212|Ty Jerome|Util|MEM-PG,SG|
+10|APEX DOMINION|10443|Collin Murray-Boyles|BN|TOR-PF,C|
+10|APEX DOMINION|6057|De'Anthony Melton|BN|GSW-PG,SG|
+10|APEX DOMINION|10571|Yaxel Lendeborg|BN|GSW-SF,PF|
 10|APEX DOMINION|5660|Dejounte Murray|IL|NOP-PG,SG|O
-11|Luxus|6551|Davion Mitchell|PG|MIA-PG|
-11|Luxus|6751|Collin Gillespie|SG|PHX-PG,SG|
-11|Luxus|6580|Ayo Dosunmu|G|MIN-PG,SG|
-11|Luxus|6754|Julian Champagnie|SF|SAS-SF,PF|
-11|Luxus|6163|Zion Williamson|PF|NOP-PF,C|
-11|Luxus|10592|Cameron Boozer|F|MEM-PF,C|
+11|Luxus|6580|Ayo Dosunmu|PG|MIN-PG,SG|
+11|Luxus|6698|Dyson Daniels|SG|ATL-SG,SF|
+11|Luxus|6551|Davion Mitchell|G|MIA-PG|
+11|Luxus|6021|Mikal Bridges|SF|NYK-SF,PF|
+11|Luxus|6559|Trey Murphy III|F|NOP-SG,SF|
 11|Luxus|5432|Karl-Anthony Towns|C|NYK-PF,C|
-11|Luxus|10476|Ryan Kalkbrenner|C|CHA-C|
-11|Luxus|6413|Tyrese Maxey|Util|PHI-PG|
-11|Luxus|10285|Donovan Clingan|Util|POR-C|
-11|Luxus|10276|Jared McCain|BN|OKC-PG,SG|
+11|Luxus|10285|Donovan Clingan|C|OR-C|P
+11|Luxus|6751|Collin Gillespie|Util|HX-PG,SG|P
+11|Luxus|5636|Kris Dunn|Util|LAC-PG,SG|
 11|Luxus|10278|Ja'Kobe Walter|BN|TOR-PG,SG|
-11|Luxus|6698|Dyson Daniels|BN|ATL-SG,SF|
-11|Luxus|6164|Ja Morant|IL|POR-PG|O
-11|Luxus|6559|Trey Murphy III|IL|NOP-SG,SF|O
-12|Loe's|5161|CJ McCollum|PG|ATL-PG,SG|
-12|Loe's|6403|Devin Vassell|SG|SAS-SG,SF|
-12|Loe's|6030|Kevin Huerter|G|DET-SG,SF|
-12|Loe's|5858|Dillon Brooks|SF|PHX-SF,PF|
-12|Loe's|6025|Michael Porter Jr.|PF|BKN-SF,PF|
-12|Loe's|10595|Caleb Wilson|F|CHI-PF|O
+11|Luxus|6413|Tyrese Maxey|BN|HI-PG|P
+11|Luxus|6433|Tre Jones|BN|CHI-PG,SG|
+11|Luxus|6164|Ja Morant|BN|OR-PG|P
+11|Luxus|10592|Cameron Boozer|IL|MEM-PF,C|O
+11|Luxus|6163|Zion Williamson|IL|NOP-PF,C|O
+12|Loe's|10588|Mikel Brown Jr.|PG|BKN-PG|
+12|Loe's|6030|Kevin Huerter|SG|ET-SG,SF|D
+12|Loe's|10467|Dylan Harper|G|SAS-PG,SG,SF|
+12|Loe's|6025|Michael Porter Jr.|SF|BKN-SF,PF|
+12|Loe's|6174|P.J. Washington|PF|AL-PF,C|D
+12|Loe's|6403|Devin Vassell|F|SAS-SG,SF|
+12|Loe's|6076|Kenrich Williams|C|KC-PF,C|O
 12|Loe's|6693|Jabari Smith Jr.|C|HOU-PF,C|
-12|Loe's|5295|Aaron Gordon|C|DEN-PF,C|
-12|Loe's|10467|Dylan Harper|Util|SAS-PG,SG,SF|
-12|Loe's|5826|Donovan Mitchell|Util|CLE-PG,SG|
-12|Loe's|10296|Zaccharie Risacher|BN|DAL-SF,PF|
-12|Loe's|6174|P.J. Washington|BN|DAL-PF,C|
-12|Loe's|6073|Duncan Robinson|BN|DET-SG,SF|O
-12|Loe's|4896|Kawhi Leonard|IL|TOR-SG,SF,PF|O
+12|Loe's|6216|Jordan Poole|Util|NOP-PG,SG|
+12|Loe's|6734|Ryan Rollins|Util|MIL-PG,SG|
+12|Loe's|5826|Donovan Mitchell|BN|CLE-PG,SG|
+12|Loe's|5858|Dillon Brooks|BN|HX-SF,PF|P
+12|Loe's|4896|Kawhi Leonard|BN|TOR-SG,SF,PF|O
+12|Loe's|10595|Caleb Wilson|IL|CHI-PF|O
 12|Loe's|4612|Stephen Curry|IL|GSW-PG|O
