@@ -1,35 +1,35 @@
-# Yahoo league 17676 free agents by % owned, scraped 2026-11-30T23:02:13.232Z. pid|name|[status ]NBA-positions|%owned
+# Yahoo league 17676 free agents by % owned, scraped 2026-12-01T15:21:48.256Z. pid|name|[status ]NBA-positions|%owned
+10287|Zach Edey|O MEM - C|76%
 5161|CJ McCollum|O ATL - PG,SG|64%
 6707|Tari Eason|HOU - SG,SF,PF|37%
-5292|Andrew Wiggins|MIA - SG,SF,PF|55%
-6567|Quentin Grimes|LAL - SG,SF|34%
+5292|Andrew Wiggins|MIA - SG,SF,PF|54%
+6567|Quentin Grimes|LAL - SG,SF|32%
 10574|Kingston Flemings|ATL - PG|10%
-10288|Reed Sheppard|HOU - PG,SG|18%
-10289|Yves Missi|O NOP - C|38%
-10278|Ja'Kobe Walter|TOR - PG,SG|23%
-10447|Khaman Maluach|P HX - C|34%
-10275|Tristan da Silva|O RL - SF,PF|26%
-10280|Terrence Shannon Jr.|MIN - SG,SF|21%
-5295|Aaron Gordon|O DEN - PF,C|64%
-6499|Naji Marshall|D AL - SG,SF,PF|20%
-6406|Aaron Nesmith|IND - SG,SF|13%
-6019|Collin Sexton|LAL - PG,SG|9%
-4614|DeMar DeRozan|O DEN - SF,PF|27%
+10288|Reed Sheppard|HOU - PG,SG|19%
+10289|Yves Missi|Q NOP - C|35%
+10278|Ja'Kobe Walter|TOR - PG,SG|25%
+10275|Tristan da Silva|O RL - SF,PF|24%
+10588|Mikel Brown Jr.|BKN - PG|22%
+5295|Aaron Gordon|Q DEN - PF,C|63%
+6499|Naji Marshall|D AL - SG,SF,PF|21%
+6406|Aaron Nesmith|IND - SG,SF|14%
+6019|Collin Sexton|LAL - PG,SG|8%
+4614|DeMar DeRozan|Q DEN - SF,PF|26%
 6564|Isaiah Jackson|LAC - C|7%
 10452|Kasparas Jakučionis|O MIL - PG,SG|4%
 6745|Gui Santos|Q GSW - SF,PF|7%
 10122|Brice Sensabaugh|UTA - SG,SF,PF|12%
 5187|Dennis Schröder|O CHA - PG,SG|5%
-6218|Kevin Porter Jr.|Q ORL - PG,SG|25%
+6057|De'Anthony Melton|Q GSW - PG,SG|27%
+6218|Kevin Porter Jr.|Q ORL - PG,SG|24%
 6724|Jaylin Williams|O OKC - PF,C|2%
 10282|Isaiah Collier|UTA - PG,SG|3%
-6696|Bennedict Mathurin|O NOP - SG,SF|4%
-6047|Mitchell Robinson|O BOS - C|11%
+6696|Bennedict Mathurin|NOP - SG,SF|4%
+6047|Mitchell Robinson|BOS - C|10%
 5350|Jerami Grant|O MEM - SF,PF|8%
 5069|Draymond Green|GSW - PF,C|27%
 6709|Jake LaRavia|LAL - SF,PF|8%
-6577|Herbert Jones|O NOP - SG,SF|9%
-10313|Oso Ighodaro|P HX - C|8%
+6577|Herbert Jones|Q NOP - SG,SF|9%
 5958|Deandre Ayton|WAS - C|4%
 10460|Joan Beringer|MIN - PF,C|10%
 10459|Hugo González|BOS - SG,SF|1%
@@ -43,30 +43,30 @@
 10315|Kyle Filipowski|UTA - PF,C|4%
 10296|Zaccharie Risacher|D AL - SF,PF|20%
 5482|Bobby Portis|MIA - PF,C|14%
-6035|Anfernee Simons|P HI - PG,SG|12%
+6035|Anfernee Simons|P HI - PG,SG|11%
 10572|Morez Johnson Jr.|D AL - PF|6%
-10279|Jaylon Tyson|CLE - SG,SF,PF|4%
+10279|Jaylon Tyson|CLE - SG,SF,PF|5%
 5194|Tim Hardaway Jr.|MIA - SG,SF|2%
 10277|Baylor Scheierman|BOS - SG,SF|2%
-6038|Robert Williams III|Q POR - C|9%
+6038|Robert Williams III|Q POR - C|8%
 6408|Isaiah Stewart|Q MEM - PF,C|8%
 10510|Dylan Cardwell|SAC - PF,C|2%
 6578|Miles McBride|NYK - PG,SG|3%
 6619|Sam Hauser|BOS - SF,PF|7%
-6030|Kevin Huerter|Q DET - SG,SF|16%
-5824|Malik Monk|SAC - PG,SG|3%
+6030|Kevin Huerter|Q DET - SG,SF|14%
+5824|Malik Monk|SAC - PG,SG|4%
 10449|Will Riley|WAS - SF,PF|1%
-6267|Max Strus|LAC - SF,PF|6%
+6267|Max Strus|LAC - SF,PF|7%
 10453|Jase Richardson|O RL - PG,SG|0%
-5582|T.J. McConnell|Q IND - PG|3%
+5582|T.J. McConnell|Q IND - PG|2%
 10103|Jarace Walker|IND - SF,PF|2%
 10101|Gradey Dick|LAC - SG,SF|1%
 6617|Jay Huff|IND - C|2%
-6412|Precious Achiuwa|SAC - PF,C|18%
-10496|Maxime Raynaud|O SAC - C|13%
-10585|Keaton Wagler|LAC - SG|16%
-10099|Bilal Coulibaly|WAS - SG,SF|9%
-6568|Bones Hyland|MIN - PG,SG|15%
+6412|Precious Achiuwa|SAC - PF,C|21%
+10496|Maxime Raynaud|O SAC - C|14%
+10585|Keaton Wagler|LAC - SG|15%
+10099|Bilal Coulibaly|WAS - SG,SF|8%
+6568|Bones Hyland|MIN - PG,SG|16%
 6170|Jaxson Hayes|UTA - C|12%
 10050|Leonard Miller|Q CHI - SF,PF|1%
 6400|Obi Toppin|IND - SF,PF|9%
@@ -77,35 +77,36 @@
 5317|Marcus Smart|HOU - PG,SG|3%
 10469|Nique Clifford|O KC - SG,SF|1%
 10070|GG Jackson|O MEM - SF,PF,C|1%
-6217|Keldon Johnson|Q SAS - SF,PF|11%
+6217|Keldon Johnson|SAS - SF,PF|10%
 10573|Bennett Stirtz|O KC - PG|4%
 10607|Trevon Brazile|D EN - PF|2%
 10448|Tre Johnson|WAS - PG,SG,SF|2%
-6254|Luguentz Dort|ATL - SG,SF|6%
+6254|Luguentz Dort|ATL - SG,SF|8%
 5959|Marvin Bagley III|D EN - PF,C|1%
 6717|Nikola Jović|MIA - PF,C|1%
 10335|Adem Bona|P HI - C|2%
 10273|Bub Carrington|WAS - PG,SG|1%
-5015|Andre Drummond|O NYK - C|8%
+5015|Andre Drummond|O NYK - C|7%
 6705|Mark Williams|O PHX - C|6%
 10121|Noah Clowney|BKN - PF,C|7%
 6786|Daeqwon Plowden|SAC - SG,SF|0%
 5823|Zach Collins|CHI - C|0%
 10107|Cason Wallace|O OKC - PG,SG,SF|18%
 6269|Javonte Green|D ET - SG,SF|4%
-5903|Luke Kornet|SAS - C|4%
-6616|Jordan Goodwin|P HX - PG,SG|5%
+5903|Luke Kornet|SAS - C|5%
 6725|Max Christie|D AL - SG,SF|2%
-5825|Luke Kennard|P HX - SG,SF|1%
+6616|Jordan Goodwin|P HX - PG,SG|6%
 10476|Ryan Kalkbrenner|CHA - C|4%
-6632|Justin Champagnie|O WAS - SF,PF|2%
-5013|Harrison Barnes|SAS - PF|1%
+5825|Luke Kennard|P HX - SG,SF|1%
 6755|AJ Green|MIL - PG,SG,SF|1%
+6632|Justin Champagnie|O WAS - SF,PF|2%
 6206|Goga Bitadze|O RL - C|4%
+5013|Harrison Barnes|SAS - PF|1%
 5739|Gary Payton II|GSW - SG,SF|1%
 6452|Sam Merrill|CLE - SG,SF|2%
-5159|K. Caldwell-Pope|P HI - SG,SF|2%
+5159|K. Caldwell-Pope|P HI - SG,SF|3%
 10263|Ronald Holland II|D ET - SF,PF|2%
+5637|Buddy Hield|CHI - SG,SF|29%
 6397|Isaac Okoro|CHI - SG,SF|5%
 6556|Moses Moody|O GSW - SG,SF,PF|1%
 6742|Karlo Matković|NOP - PF,C|2%
@@ -113,89 +114,88 @@
 6613|Jose Alvarado|NYK - PG|1%
 10292|Ryan Dunn|P HX - SF,PF|1%
 10485|Will Richard|GSW - SG,SF|1%
+6572|Santi Aldama|D AL - PF|3%
 4390|Russell Westbrook|NA SAC - PG,SG|0%
 6679|Brandon Williams|GSW - PG|2%
 6053|Bruce Brown|NA NYK - PG,SG|0%
-6572|Santi Aldama|D AL - PF|3%
 6037|Landry Shamet|NYK - SG,SF|16%
 6776|Quenton Jackson|IND - PG,SG|4%
+10075|Jordan Walsh|BOS - SF,PF|1%
 6594|Luka Garza|BOS - C|1%
 6614|Jock Landale|O ATL - C|1%
-10075|Jordan Walsh|BOS - SF,PF|1%
 10498|Sion James|CHA - SG,SF|1%
 6652|Dru Smith|MIA - PG,SG|0%
+10461|Walter Clayton Jr.|D AL - PG,SG|2%
 6255|John Konchar|NA NYK - SG,SF|0%
 5855|Thomas Bryant|CLE - C|1%
-10461|Walter Clayton Jr.|D AL - PG,SG|2%
 6429|Vít Krejčí|O POR - SG,SF|0%
 6697|Shaedon Sharpe|O POR - PG,SG|3%
 6396|Patrick Williams|CHI - SF,PF|1%
 10145|Craig Porter Jr.|CLE - PG,SG|0%
 4886|Jonas Valančiūnas|NA DEN - C|0%
-5336|Clint Capela|HOU - C|1%
-6058|Svi Mykhailiuk|Q UTA - SG,SF|5%
-6557|Corey Kispert|ATL - SG,SF|1%
-10051|Sidy Cissoko|P OR - SF,PF|6%
-10308|Quinten Post|MEM - C|0%
-10119|Kris Murray|MEM - SG,SF|4%
 4246|Mike Conley|BOS - PG|1%
-6766|Simone Fontecchio|MIA - SF,PF|0%
+5336|Clint Capela|HOU - C|1%
+6058|Svi Mykhailiuk|O UTA - SG,SF|4%
+6557|Corey Kispert|ATL - SG,SF|1%
+10119|Kris Murray|MEM - SG,SF|5%
+10308|Quinten Post|MEM - C|0%
 10110|Taylor Hendricks|MEM - PF,C|4%
+6766|Simone Fontecchio|MIA - SF,PF|0%
 6031|Josh Okogie|UTA - SG,SF|0%
-6236|Terance Mann|BKN - SG,SF|0%
-6275|Caleb Martin|D DAL - SF,PF|10%
 5073|Khris Middleton|WAS - SF,PF|1%
+6236|Terance Mann|BKN - SG,SF|0%
+6275|Caleb Martin|Q DAL - SF,PF|9%
+10456|Danny Wolf|BKN - PF,C|8%
 10069|Mouhamed Gueye|O ATL - PF,C|0%
 4487|Nicolas Batum|NA LAC - SF,PF|0%
 6655|Micah Potter|P OR - PF,C|0%
-10456|Danny Wolf|BKN - PF,C|9%
 10116|Olivier-Maxence Prosper|MEM - SF,PF,C|1%
-10494|Javon Small|MEM - PG,SG|3%
-10393|Spencer Jones|O DEN - SF,PF|0%
+10494|Javon Small|MEM - PG,SG|2%
 5651|Caris LeVert|MIL - SG,SF|0%
-6410|Josh Green|UTA - SG,SF|0%
+10393|Spencer Jones|Q DEN - SF,PF|0%
 5484|Tyus Jones|D EN - PG|0%
+6410|Josh Green|UTA - SG,SF|0%
 6735|Josh Minott|BKN - SF,PF|0%
 6043|Jevon Carter|O RL - PG,SG|1%
-10113|Ben Sheppard|O IND - SG,SF|0%
 6052|Jarred Vanderbilt|LAL - PF,C|0%
-10455|Nolan Traore|O BKN - PG|7%
-5357|Jordan Clarkson|NYK - SG,SF|1%
+10113|Ben Sheppard|O IND - SG,SF|0%
+10455|Nolan Traore|O BKN - PG|6%
+5357|Jordan Clarkson|Q NYK - SG,SF|1%
 10310|Justin Edwards|P HI - SF,PF|0%
 5341|Kyle Anderson|TOR - SF,PF|0%
 6048|Gary Trent Jr.|MIL - SG,SF|0%
 10084|Jordan Miller|O LAC - SG,SF|0%
 6747|Jabari Walker|P HI - PF|2%
 5647|Guerschon Yabusele|NA CHI - PF,C|0%
+6604|Trendon Watford|NOP - PF|0%
 10391|Jamison Battle|TOR - SF,PF|1%
 10472|Tyrese Proctor|CLE - PG,SG|6%
-6604|Trendon Watford|NOP - PF|0%
 6036|Moritz Wagner|O BKN - C|4%
 6600|Jericho Sims|MIL - PF,C|0%
 10283|Cody Williams|MIN - SG,SF|0%
 6772|Pat Spencer|P HX - PG,SG|0%
 10397|Nae'Qwan Tomlin|O CLE - SF,PF|0%
-6701|Ousmane Dieng|MIL - SF,PF|5%
-6704|Ochai Agbaji|NA OKC - SG,SF|0%
-10314|Tyler Kolek|NYK - PG,SG|1%
 10112|Julian Strawther|D EN - SG,SF|1%
+10314|Tyler Kolek|NYK - PG,SG|1%
+6704|Ochai Agbaji|NA OKC - SG,SF|0%
 10086|Jaylen Clark|O MIN - SG,SF|0%
-10489|Jamir Watkins|O WAS - SG,SF|0%
-10089|Jalen Slawson|IND - SF,PF|3%
-6471|Anthony Gill|WAS - PF,C|0%
-5643|Taurean Prince|O DET - SF,PF|0%
-10078|Tristan Vukcevic|O WAS - C|0%
 10466|Carter Bryant|SAS - SF,PF|1%
+10489|Jamir Watkins|O WAS - SG,SF|0%
 6730|Bryce McGowens|NOP - SG,SF|0%
+10089|Jalen Slawson|IND - SF,PF|2%
+6471|Anthony Gill|WAS - PF,C|0%
 10295|Tidjane Salaün|CHA - PF,C|0%
 10152|Leaky Black|SAC - SF,PF|2%
+5643|Taurean Prince|O DET - SF,PF|0%
+10078|Tristan Vukcevic|O WAS - C|0%
+6210|Grant Williams|CHA - PF,C|1%
 10497|Micah Peavy|O KC - SF,PF|0%
 10117|Kobe Brown|IND - SF,PF|0%
+6017|Mo Bamba|UTA - C|12%
 10064|Rayan Rupert|P HI - SG,SF|0%
-6017|Mo Bamba|UTA - C|13%
 5487|Larry Nance Jr.|IND - PF,C|0%
 10080|Trayce Jackson-Davis|TOR - C|0%
-6210|Grant Williams|CHA - PF,C|1%
 5356|Dwight Powell|NA DAL - C|0%
 5338|Bogdan Bogdanović|HOU - PG,SG,SF|1%
 10511|Ryan Nembhard|D EN - PG|0%
+5764|Lonzo Ball|NA CLE - PG,SG|0%
